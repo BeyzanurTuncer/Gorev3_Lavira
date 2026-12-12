@@ -7,3 +7,4 @@ int main(void)
     printf("%d\n", x);
     return 0;
 }
+//Derlemeye çalışınca (gcc const_hata.c -o const_hata) program derlenmez ve şuna benzer bir hata verir: const_hata.c: In function 'main':const_hata.c:6:7: error: assignment of read-only variable 'x'
